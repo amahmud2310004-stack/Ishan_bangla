@@ -1,0 +1,6 @@
+{
+  "name": "GCSE Bangla Flashcards",
+  "description": "Complete Pearson Edexcel International GCSE Bangla vocabulary flashcard deck with all 2,307 English-to-Bangla words across every theme and topic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
